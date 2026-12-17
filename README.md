@@ -7,7 +7,7 @@
 
 I am a COREN-registered Agricultural Engineer with a PhD in Bioscience Engineering from Ghent University, Belgium, and over 15 years of multidisciplinary experience spanning engineering, innovation project management, scientific research, technology development, digital transformation and sustainable agricultural systems.
 
-My interests lie at the intersection of engineering, data science, technological innovation, sustainable development and sustainable food systems. 
+My interests lie at the intersection of engineering, data science, technological innovation, sustainable development and resilient food systems.
 
 ## Flagship Research & Innovation
 
@@ -43,7 +43,7 @@ I co-developed and led the field validation of a pioneering integrated on-line s
 
 ## Professional & Research Collaboration
 
-Open to opportunities in engineering, food systems, Programme management, innovation project management, research, technology development, digital transformation and multidisciplinary collaboration.
+Open to opportunities in engineering, food systems, programme management, innovation project management, research, technology development, digital transformation and multidisciplinary collaboration.
 
 ## Connect With Me
 
